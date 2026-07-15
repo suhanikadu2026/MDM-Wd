@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Resume</title>
+    <style>
+        /* Modern Reset and Variables */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #333333;
+            --bg-color: #f4f6f7;
+            --container-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 40px 20px;
+        }
+
+        /* Resume Container */
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--container-bg);
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+
+        /* Header Section with Profile Layout */
+        header {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .profile-photo {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #eaeded;
+        }
+
+        .header-text {
+            flex: 1;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+        }
+
+        /* Section Layout */
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h3 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Job & Education Entries */
+        .entry {
+            margin-bottom: 20px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .entry-title {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        .entry-company {
+            font-style: italic;
+            color: #7f8c8d;
+        }
+
+        .entry-date {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+
+        .entry ul {
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        .entry li {
+            margin-bottom: 5px;
+        }
+
+        /* Skills Layout */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background-color: #eaeded;
+            color: var(--secondary-color);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Print Optimization */
+        @media print {
+            body {
+                background-color: #fff;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            .skill-tag {
+                border: 1px solid #ccc;
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        
+        <!-- Header -->
+        <header>
+            <!-- Profile Photo Section -->
+            <img class="profile-photo" src="closeup-young-female-professional-making-eye-contact-against-colored-background.jpg" alt="Profile Photo">
+            
+            <div class="header-text">
+                <h1>Suhani Kadu</h1>
+                <h2>Senior Software Engineer</h2>
+                <div class="contact-info">
+                    <span>📧 suhanikaadu@email.com</span>
+                    <span>📱 (123) 456-7890</span>
+                    <span>📍 Nagpur</span>
+            
+                </div>
+            </div>
+        </header>
+
+        <!-- Summary -->
+        <section>
+            <h3>Professional Summary</h3>
+            <p>Results-driven Software Engineer with over 5 years of experience designing, building, and maintaining scalable web applications. Proven track record of improving system performance and collaborating across functional teams to deliver high-quality software solutions.</p>
+        </section>
+
+        <!-- Experience -->
+        <section>
+            <h3>Work Experience</h3>
+            
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Senior Software Engineer</span>
+                    <span class="entry-date">Jan 2023 - Present</span>
+                </div>
+                <div class="entry-company">Tech Solutions Inc.</div>
+                <ul>
+                    <li>Led a team of 4 developers to redesign a legacy e-commerce platform, increasing page load speeds by 40%.</li>
+                    <li>Implemented automated CI/CD pipelines, cutting deployment errors down by 25%.</li>
+                    <li>Collaborated closely with product managers to scope and deploy 10+ high-impact platform features.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Software Engineer</span>
+                    <span class="entry-date">Jun 2021 - Dec 2022</span>
+                </div>
+                <div class="entry-company">Innovate Web Labs</div>
+                <ul>
+                    <li>Developed and maintained RESTful APIs handling over 1 million daily requests.</li>
+                    <li>Optimized database queries, reducing server response times by 15%.</li>
+                    <li>Wrote clean, well-tested code using React and Node.js.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h3>Education</h3>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">B. Tech in Computer Science</span>
+                    <span class="entry-date">2017 - 2021</span>
+                </div>
+                <div class="entry-company">RTMN Univercity</div>
+                <p>Graduated with Honors (GPA: 3.8/4.0)</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section>
+            <h3>Skills</h3>
+            <div class="skills-container">
+                <span class="skill-tag">JavaScript / TypeScript</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL & NoSQL</span>
+                <span class="skill-tag">Git / GitHub</span>
+                <span class="skill-tag">AWS Cloud</span>
+                <span class="skill-tag">Agile / Scrum</span>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
